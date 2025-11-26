@@ -1,0 +1,18 @@
+{
+  "name": "rubrik-lite-js",
+  "type": "module",
+  "version": "0.1.0",
+  "bin": {
+    "rubrik-lite": "src/demo.js"
+  },
+  "scripts": {
+    "demo": "node src/demo.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "mime-types": "^2.1.35",
+    "pg": "^8.11.5"
+  }
+}
